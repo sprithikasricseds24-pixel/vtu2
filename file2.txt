@@ -1,1 +1,6 @@
 "Another file another day" 
+"Making changes for stashing" 
+<<<<<<< Updated upstream
+=======
+"Making changes for stashing and popping" 
+>>>>>>> Stashed changes
